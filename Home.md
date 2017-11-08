@@ -73,19 +73,19 @@ Classi | 2017/9/1 ~ 現在
     * React, Redux, ES2015, SCSS, Babel, Webpack, Yarn, Gulp, ESLint
 * 役割
     * 外部の会社の開発メンバーとして参画
+        * フロントエンド開発を担当
         * React, Redux を使用したアプリケーション開発
         * CSS は SCSS を使用し、設計思想は BEM を採用
         * フロントエンド部分のコードレビューも担当
 
-
 ### 2017/09 Classi 株式会社 入社
 ### 2016/09 ~ 現在
-**学校向けサービスの設定登録画面開発のフロントエンドを担当**
+**学校向けサービスの設定登録画面開発**
 * 使用技術
     * JavaScript, SCSS, Rails, Backbone, Redis, MySQL
 * 役割
     * 開発メンバーとして
-        * Rails アプリケーションの View 開発を担当
+        * Rails アプリケーションの View 開発(フロントエンド)を担当
         * View のテンプレートに Slim を使用
         * CSS は SCSS を使用し、設計思想は SMACSS を採用
         * JS 部分は Backbone.js を使用

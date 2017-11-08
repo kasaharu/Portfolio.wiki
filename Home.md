@@ -67,7 +67,7 @@ Classi | 2017/9/1 ~ 現在
     * リリース加速に向け開発終盤に開発メンバーとして
         * バグ改修が主な作業
 
-### 2016/09 
+### 2016/09 ~
 **業務委託として B to B 向け業務アプリケーション開発のフロントエンドを担当**
 * 使用技術
     * React, Redux, ES2015, SCSS, Babel, Webpack, Yarn, Gulp, Immutable.js
@@ -79,6 +79,7 @@ Classi | 2017/9/1 ~ 現在
 
 
 ### 2017/09 Classi 株式会社 入社
+### 2016/09 ~ 現在
 **学校向けサービスの設定登録画面開発のフロントエンドを担当**
 * 使用技術
     * JavaScript, SCSS, Rails, Backbone, Redis, MySQL

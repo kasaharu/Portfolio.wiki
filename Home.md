@@ -49,10 +49,10 @@ Classi | 2017/9/1 ~ 現在
 ### 2014/10 ~
 **社外動画配信サービスサービスのリプレイス案件**
 * 使用技術
-    * PHP, PostgreSQL, Nginx, Vagrant, AWS
+    * JavaScript(jQuery), PHP, PostgreSQL, Nginx, Vagrant, AWS
 * 役割
     * 開発メンバー → チームリーダー
-        * サーバアプリケーション開発のメンバーとして参加
+        * アプリケーション開発のメンバーとして参加
         * チームリーダーになったあとはプロジェクト管理・外注管理・コードレビューなどを担当
 
 ### 2016/02 ~
@@ -70,7 +70,7 @@ Classi | 2017/9/1 ~ 現在
 ### 2016/09 ~
 **業務委託として B to B 向け業務アプリケーション開発のフロントエンドを担当**
 * 使用技術
-    * React, Redux, ES2015, SCSS, Babel, Webpack, Yarn, Gulp, Immutable.js
+    * React, Redux, ES2015, SCSS, Babel, Webpack, Yarn, Gulp, ESLint
 * 役割
     * 外部の会社の開発メンバーとして参画
         * React, Redux を使用したアプリケーション開発
